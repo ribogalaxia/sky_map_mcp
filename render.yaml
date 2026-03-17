@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sky-map-mcp
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: SWISSEPH_PATH
+        value: /app/ephe
